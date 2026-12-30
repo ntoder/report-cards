@@ -6,8 +6,8 @@ const HEAD = ['תאריך', 'שם', 'ציון', 'מתוך', 'קטעים עם ט�
 function sheet_(tab) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(tab);
-  if (!sh) {
-    sh = ss.insertSheet(tab, ss.getSheets().length);
+  if (!sh) sh = ss.insertSheet(tab, ss.getSheets().length);
+  if (sh.getLastRow() === 0) {
     sh.setRightToLeft(true);
     sh.appendRow(HEAD);
     sh.getRange(1, 1, 1, HEAD.length).setFontWeight('bold').setBackground('#0b4f7c').setFontColor('#ffffff');
@@ -52,5 +52,5 @@ function doPost(e) {
 
 // פתיחת הכתובת בדפדפן מראה רק שהחיבור עובד, בלי שמות
 function doGet() {
-  return ContentService.createTextOutput('OK 2');
+  return ContentService.createTextOutput('OK 3');
 }

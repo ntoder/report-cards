@@ -352,7 +352,7 @@ const show=o=>{cur=o;$('ms').classList.toggle('on',o.s=='ms');
  const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
  if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
  cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
-const DUR={};
+const DUR={"1-0":4.78,"1-1":3.87,"1-2":3.9,"1-q":2.4,"2-0":4.63,"2-1":4.18,"2-2":2.52,"2-3":4.76,"2-q":3.53,"3-0":3.64,"3-1":5.26,"3-2":3.79,"3-3":2.98,"3-q":4.35,"4-0":6.49,"4-1":4.9,"4-2":5.17,"4-3":3.34,"4-q":2.83,"5-0":3.89,"5-1":5.11,"5-2":3.3,"5-q":3.15,"6-0":4.11,"6-1":4.45,"6-2":4.56,"6-q":1.83,"7-0":4.72,"7-1":3.78,"7-2":2.02,"7-3":4.87,"7-q":4.12,"8-0":3.69,"8-1":3.78,"8-2":4.09,"8-3":2.74,"8-q":5.06,"9-0":3.62,"9-1":4.07,"9-2":4.17,"9-q":3.69,"10-0":3.27,"10-1":2.43,"10-2":3.04,"10-3":4.57,"10-q":3.78};
 const REC=true; // true: מנגן את הקריינות מתיקיית voice
 const len=o=>REC&&vOn&&DUR[C[i].id+'-'+k]?Math.max(2900,DUR[C[i].id+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
 // קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
@@ -412,7 +412,7 @@ chaps();ro.observe($('st'));
 </script>
 <script>
 // הדמות בעמוד הפתיחה. GD: אורך ההקלטה של כל משפט בשניות
-{const GD={},GL=["שלום! הגיע הזמן למלא תעודות, ואני כאן כדי לעזור.", "עושים את זה בשני שלבים: קודם ערכים והתנהגות, ואחר כך ציונים.", "והכי חשוב: לא לשכוח לשמור כל כמה דקות. בהצלחה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
+{const GD={"g-0":4.35,"g-1":5.06,"g-2":4.88},GL=["שלום! הגיע הזמן למלא תעודות, ואני כאן כדי לעזור.", "עושים את זה בשני שלבים: קודם ערכים והתנהגות, ואחר כך ציונים.", "והכי חשוב: לא לשכוח לשמור כל כמה דקות. בהצלחה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
 const voiced=()=>GL.every((_,j)=>GD['g-'+j]);
 const stop=()=>{clearTimeout(tm);au.pause();g.classList.remove('tk')};
 const say=()=>{clearTimeout(tm);if(n>=GL.length){g.classList.remove('tk');$('gr').textContent=voiced()?'להשמיע שוב':'עוד פעם';return}

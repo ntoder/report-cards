@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>איך ממלאים תעודות</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f1f4f8;--deep:#083a5c;--ink:#1f2933;--mu:#5b6775;--ln:#d5dde6;--sky:#e3eef7;--cy:#0b4f7c;--ye:#f2b63d;--dark:#1f2933;--ok:#1f7a50;--no:#b83232;--gr:linear-gradient(270deg,#0b4f7c,#f2b63d 55%,#9ccf9f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(250deg,#cfe2f1,#fdf0d0 55%,#dcefdc) fixed var(--bg);color:var(--ink);font:17px/1.5 Heebo,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--ye);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{--w:min(100%,calc((100dvh - 370px)*1.706));max-width:1240px;margin:auto;padding:18px 16px 28px}
+main>*{width:max(var(--w),min(100%,620px));margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:16px;padding:18px max(16px,4vw) 10px}
+header::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:var(--gr)}
+header img{height:clamp(50px,8vh,68px);width:auto;display:block}
+h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;color:var(--cy)}
+#nm{max-width:560px;width:100%;margin-top:clamp(10px,5vh,60px);background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;border-radius:14px;padding:clamp(20px,4vw,36px);box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#nm h2{margin:0 0 6px;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--cy)}#nm p{margin:0 0 18px}#nm label{display:block;font-weight:700;margin-bottom:6px}
+#nm input{width:100%;font:inherit;font-size:20px;min-height:54px;padding:8px 14px;border:2px solid #9fb3da;border-radius:10px;background:#fff;color:var(--ink)}
+#nm #ne{color:var(--no);font-weight:700;min-height:1.5em;margin:6px 0 10px}#nm #ni{margin:16px 0 0;font-size:15px;color:var(--mu)}
+#ch{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
+#ch button{width:100%;text-align:start;padding:0 0 4px;font-size:clamp(13px,1.6vw,14px);line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+#ch button:disabled{cursor:default;color:var(--mu)}
+#ch i{display:block;height:7px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1px #c3cfdb;margin-bottom:6px;flex:none;overflow:hidden}
+#ch i b{display:block;height:100%;width:0;background:var(--c);transition:width .4s}
+#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:1250px),(max-height:720px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
+#ch [aria-current]{font-weight:700;color:var(--cy)}
+main>#ch{width:100%}#ch button{font-size:12.5px}
+@media(min-width:861px) and (max-height:720px){main{--w:min(100%,calc((100dvh - 330px)*1.706));padding-top:8px}header{padding-top:14px;padding-bottom:6px}#cp{font-size:20px!important;min-height:2.7em!important;margin-bottom:8px!important}#now{margin-bottom:6px}}
+#st{position:relative;aspect-ratio:1600/938;overflow:hidden;border-radius:18px;border:7px solid #0000;background:linear-gradient(var(--dark),var(--dark)) padding-box,var(--gr) border-box;box-shadow:0 14px 34px #10182833}
+#st.sm{width:min(100%,58vh)}
+#wd{position:absolute;left:0;top:0;width:1600px;height:938px;transform-origin:0 0;direction:ltr;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+#wd>img,#ms{position:absolute;inset:0;width:1600px;height:938px;opacity:0;transition:opacity .35s}
+#wd>.on{opacity:1}
+#rg i{position:absolute;border:6px solid var(--ye);border-radius:14px;animation:pop .45s}
+@keyframes pop{from{transform:scale(1.25);opacity:0}}
+#tp{position:absolute;width:90px;height:90px;margin:-45px;border-radius:50%;background:#ffd23fb0;border:6px solid #fff;opacity:0}
+#tp.go{animation:tap 1s var(--d) both}
+@keyframes tap{0%{transform:scale(2.4);opacity:0}45%{transform:scale(1);opacity:1}60%{transform:scale(.7);opacity:1}100%{transform:scale(1.7);opacity:0}}
+#ct{position:absolute;left:955px;top:106px;width:94px;height:60px;background:#1b2140;color:#fff;font:500 50px/60px Heebo,Arial;text-align:right;padding-right:8px}
+.pg{position:absolute;top:290px;width:150px;height:205px;background:#fff;box-shadow:0 6px 16px #0005;padding:26px 20px;animation:drop .6s both}
+.pg::before{content:"";display:block;height:140px;background:repeating-linear-gradient(#8794b3 0 6px,#fff 6px 20px)}
+@keyframes drop{from{transform:translateY(-120px);opacity:0}}
+#ex .st g{animation:drop .35s both}#ex .go{animation:out 1.3s .9s both}@keyframes out{to{transform:translateX(-1300px)}}
+.ten{position:absolute;left:1230px;top:90px;width:260px;height:260px;border-radius:50%;background:#fff;border:14px solid var(--ye);color:var(--cy);font:800 140px/232px Heebo,Arial;text-align:center;animation:pop .4s 1.7s both}.ten.zero{animation-delay:2.1s}
+#bk{position:absolute;left:560px;top:250px;width:480px;height:430px;animation:drop .7s 1.6s both}
+#hs button{position:absolute;border-radius:14px;outline-offset:0}
+#hs button:hover{box-shadow:0 0 0 6px #ffd23faa}
+#hs .no{box-shadow:0 0 0 8px var(--no)}#hs .ok{box-shadow:0 0 0 8px #19b56a}
+#go{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#ffffffe6;color:var(--ink);text-align:center;padding:16px}
+#go p{margin:0;font-size:clamp(17px,2.4vw,24px);font-weight:500}
+.pr{background:var(--cy);color:#fff;font-weight:700;font-size:20px;min-height:54px;padding:8px 34px;border-radius:10px;box-shadow:0 6px 16px -8px #0b4f7c}
+.pr:hover{background:var(--deep)}
+#dg{position:absolute;inset:0;background:#0006;opacity:0;transition:opacity .3s;font:12px/1.2 "Segoe UI",Arial,sans-serif;color:#111}#dg.on{opacity:1}
+#dg>div{position:absolute;left:373px;top:31px;width:449px;height:461px;transform:scale(1.9);transform-origin:0 0;background:#f0f0f0;border:1px solid #888;box-shadow:0 8px 26px #0007}
+#dg i{position:absolute;font-style:normal;white-space:nowrap}#dg .f{background:#fff;border:1px solid #ccc;border-bottom-color:#555;padding:3px 5px;letter-spacing:2px}#dg .g{color:#999}#dg .g.f{background:#f0f0f0;border-color:#ccc;letter-spacing:0}
+#dg .x{border:1px solid #d5d5d5}#dg .b{background:#fdfdfd;border:1px solid #ccc;border-radius:3px;display:grid;place-items:center}#dg .o{width:13px;height:13px;border-radius:50%;border:1px solid #aaa}
+#sc{position:absolute;inset:0;background:#dcebf7;opacity:0;transition:opacity .35s}#sc svg{width:1600px;height:938px;display:block;direction:ltr}#sc text{font-family:Heebo,Arial;font-weight:800;direction:rtl}#sc .in{animation:drop .8s .5s both}#sc .out{animation:gl 1.4s .7s both}@keyframes gl{from{transform:translateY(-150px)}}
+#pp{position:absolute;inset:0;overflow:hidden;direction:rtl;font:500 25px/1.1 Heebo,Arial;color:#14203f}
+#pp i{position:absolute;font-style:normal;display:flex;align-items:center}
+#pp .tab{border-radius:8px 8px 6px 6px;box-shadow:0 0 0 2000px #0f1a48a6;outline:5px solid #cfe9ff}
+#pp .box{background:linear-gradient(#cfe6fb,#e3f2fd);border-radius:10px;box-shadow:0 10px 30px #0008;border-top:16px solid #a9cdf0}
+#pp .grp{background:#9fc0ea88;border-radius:8px}
+#pp .btn{background:linear-gradient(#fff,#e4e8ef);border-radius:6px;box-shadow:3px 4px 0 #35466f;padding:4px 14px;gap:12px;justify-content:space-between;text-align:right;white-space:pre-line}
+#pp .btn.sel{background:linear-gradient(#fff3c9,#f6cf6a);box-shadow:0 0 0 4px #f2b400,3px 6px 0 #35466f}
+#pp .btn.dim{opacity:.4;box-shadow:none;border:2px solid #35466f}
+#pp .btn.c{justify-content:center;text-align:center}
+#pp .rd{border-radius:50%;background:linear-gradient(#fff,#d5dae3);box-shadow:2px 5px 8px #0007;justify-content:center;font-weight:700}
+#pp .lb{white-space:nowrap}#pp svg{flex:none;display:block;direction:ltr}
+#rg.mn i{border-color:#e0301e;box-shadow:0 0 0 3px #fff}
+.dot{position:absolute;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffbd8,#f2c200 60%,#a67c00);box-shadow:0 2px 5px #0008;animation:pop .5s}
+/* Word */
+#ms{background:#fff;color:#222;direction:rtl;font:24px/1.2 "Segoe UI",Heebo,Arial}
+#ms>*{position:absolute}
+#ms .sb{right:0;top:0;width:280px;height:938px;background:#2b579a;color:#fff;padding:120px 0 0}
+#ms .sb span{display:block;padding:12px 44px}#ms .sb .cur{background:#4a73b0}
+#ms .pv{left:0;top:0;width:740px;height:938px;background:#e8e8e8}
+#ms .pv::after{content:"";position:absolute;left:130px;top:70px;width:480px;height:680px;background:linear-gradient(#fff,#fff) 0 0/100% 50px no-repeat,linear-gradient(90deg,#fff 0 50px,#0000 50px 430px,#fff 430px),repeating-linear-gradient(#aeb4c0 0 7px,#fff 7px 27px);box-shadow:0 3px 14px #0003}
+#ms h2,#ms h3{margin:0;color:#2b579a;right:310px;font-weight:500}#ms h2{color:#333;font-size:56px;top:24px}#ms h3{font-size:34px}
+.bx{border:2px solid #aaa;background:#fff;display:flex;align-items:center;gap:16px;padding:0 16px;line-height:1.15}
+.bx small,.li small{display:block;color:#555;font-size:19px}
+.bx svg,.li svg{width:40px;height:40px;flex:none}
+.bx::after{content:"";border:8px solid #0000;border-top-color:#444;margin-inline-start:auto;margin-top:8px}.bx.n::after{display:none}
+.li{left:790px;width:500px;height:49px;background:#fff;display:flex;align-items:center;gap:16px;padding:0 16px;font-size:21px;line-height:1.05;font-weight:600}
+.li small{font-size:16px;font-weight:400}.li.er small{color:#b3261e}
+#ls{left:0;top:0;opacity:0;transition:opacity .25s}#ls.on{opacity:1}#ls .li{position:absolute}
+#ls::before{content:"";position:absolute;left:784px;top:380px;width:512px;height:548px;background:#fff;box-shadow:0 4px 18px #0006}
+</style>
+<header><img src="logo.png" alt="נצח ישראל"><h1>איך ממלאים תעודות</h1></header>
+<main>
+<form id="nm"><div id="gy"><style>@media(min-width:900px){#nm{max-width:1120px!important;width:auto;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto) 1fr;column-gap:44px;margin-top:28px!important;margin-bottom:28px!important}#nm[hidden]{display:none}#nm>*{grid-column:1}#nm>#gb{justify-self:start}#nm>#fy{grid-column:2;grid-row:1/-1;margin:0;align-self:start}}@media(min-width:900px) and (max-height:720px){#nm{margin-top:10px!important;padding:22px 30px!important}#gy{margin-bottom:10px!important}#nm h2{font-size:28px}#nm p{margin-bottom:8px!important}#nm #ne{min-height:0;margin:4px 0}}#gy{display:flex;gap:16px;align-items:center;margin:0 0 22px}#gy svg{width:132px;height:132px;flex:none}#gb2{flex:1;min-width:0;position:relative;background:#eaf3fb;border-radius:16px;padding:14px 18px;min-height:112px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:8px}#gb2::before{content:"";position:absolute;right:-13px;top:44px;border:8px solid transparent;border-left-color:#eaf3fb;border-right-width:0;border-left-width:14px}#gt{margin:0;font-size:19px;font-weight:600;line-height:1.35;max-width:none}#gr{align-self:flex-start;background:none;border:0;padding:6px 0;min-height:36px;color:#0b4f7c;font:700 16px Heebo,Arial;text-decoration:underline;cursor:pointer}#gy .mo{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(.22)}#gy.tk .mo{animation:gm .34s infinite alternate ease-in-out}#gy.tk .hd{animation:gh 1.5s infinite ease-in-out}#gy .hd{transform-origin:70px 80px}#gy .ey{transform-box:fill-box;transform-origin:center;animation:ge 4s infinite}#gy .pa{transform-origin:112px 118px}#gy.tk .pa{animation:gp .9s infinite alternate ease-in-out}@keyframes gm{to{transform:scaleY(1)}}@keyframes gh{50%{transform:rotate(-4deg) translateY(-3px)}}@keyframes ge{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}@keyframes gp{to{transform:rotate(10deg)}}@media(prefers-reduced-motion:reduce){#gy *{animation:none!important}}@media(max-width:480px){#gy{gap:12px}#gy svg{width:88px;height:88px}#gb2{padding:12px 14px;min-height:150px}#gb2::before{top:36px}#gt{font-size:17px}}</style>
+<svg viewBox="0 0 140 140" aria-hidden="true"><g class="hd"><circle cx="70" cy="76" r="54" fill="#ffd34d" stroke="#14203f" stroke-width="4"/><path d="M32 40Q70 2 108 40Q70 28 32 40z" fill="#0b4f7c" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/><circle cx="40" cy="90" r="8" fill="#f79a5b" opacity=".6"/><circle cx="100" cy="90" r="8" fill="#f79a5b" opacity=".6"/><g class="ey"><ellipse cx="52" cy="70" rx="6" ry="8.5" fill="#14203f"/><ellipse cx="88" cy="70" rx="6" ry="8.5" fill="#14203f"/></g><path d="M42 54q9-7 18-2M80 52q9-5 18 2" fill="none" stroke="#14203f" stroke-width="4" stroke-linecap="round"/><path class="mo" d="M50 92h40q-2 24-20 24t-20-24z" fill="#8c2f2f" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/></g><g class="pa"><path d="M98 98h30v38H98z" fill="#fff" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/><path d="M104 108h18M104 116h18M104 124h11" stroke="#8794b3" stroke-width="3"/><circle cx="98" cy="122" r="8" fill="#ffd34d" stroke="#14203f" stroke-width="4"/></g></svg>
+<div id="gb2"><p id="gt"></p><button id="gr" type="button">עוד פעם</button></div></div>
+<h2>ברוכים הבאים</h2><p>לפניכם 10 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
+<label for="nf">שם פרטי ושם משפחה</label><input id="nf" name="teacher" type="text" maxlength="60" autocomplete="off" required>
+<p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום ההדרכה, השם והציון נשלחים להנהלת בית הספר.</p>
+<section id="fy"><style>#fy{margin-top:26px;border-top:6px solid #f2b63d;background:#fff8e6;border-radius:12px;padding:18px 22px;color:#14203f}#fy h3{margin:0 0 4px;font-size:22px;color:#0b4f7c}#fy p{margin:0 0 12px;font-size:18px;line-height:1.4;max-width:none}#fy dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:10px;margin:0 0 16px}#fy dl:last-child{margin:0;grid-template-columns:1fr 1fr}html,body{height:auto!important}body{min-height:100vh}#fy div{background:#fff;border-radius:10px;padding:10px 12px}#fy dt{font-size:16px;line-height:1.3}#fy dd{margin:0;font-size:27px;font-weight:800;color:#0b4f7c;line-height:1.2}#fy div{display:flex;flex-direction:column-reverse;justify-content:flex-end}</style>
+<h3>כדאי להכין מראש</h3><ul style="margin:8px 0 16px;padding-inline-start:22px;font-size:18px;line-height:1.6"><li>את הממוצע של כל תלמיד בכל מקצוע</li><li>משהו חיובי על כל תלמיד</li><li>משהו שכל תלמיד יכול לשפר</li></ul><h3>איפה ממלאים</h3><dl><div><dt>ערכים והתנהגות</dt><dd style="font-size:22px">יומן מחנך</dd></div><div><dt>ציונים</dt><dd style="font-size:22px">יומן מורה מקצועי</dd></div></dl></section></form>
+<ol id="ch" hidden></ol><p id="now" hidden></p>
+<div id="st" hidden><div id="wd">
+<div id="ms" aria-hidden="true"></div><div id="dg" aria-hidden="true"></div><div id="sc" aria-hidden="true"></div><div id="pp" aria-hidden="true"></div><div id="ex"></div><div id="rg"></div><div id="tp"></div><div id="hs"></div></div>
+
+</div>
+<style>
+#lo{margin-top:22px;min-height:150px}
+#cp{font-size:clamp(20px,2.6vw,27px);font-weight:500;line-height:1.35;margin:0 0 12px;min-height:2.7em;text-wrap:balance}
+.ct{display:flex;gap:10px;flex-wrap:wrap}
+.ct button,.gh{min-height:44px;padding:6px 18px;border-radius:9px;background:#fff;border:1px solid #b9c6d3;color:var(--cy);font-weight:700}
+.ct button:hover,.gh:hover{background:var(--sky)}
+#qu{background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;color:var(--dark);border-radius:14px;padding:18px 20px;box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#qu h2,#en h2{color:var(--cy)}#qu h2{font-size:clamp(20px,2.5vw,26px);line-height:1.25;margin:0 0 4px;text-wrap:balance}
+#qu p{margin:0}
+#op{display:grid;gap:8px;margin-top:12px}
+#op button{border:2px solid #9fb3da;border-radius:10px;min-height:50px;padding:8px 16px;text-align:start;font-weight:500}
+#op button:hover:enabled{border-color:var(--cy);background:#e9f6fb}
+#op .no{border-color:var(--no);color:var(--no)}#op .ok{border-color:var(--ok);background:#e3f6ea;color:#074f2b;opacity:1}
+#fb{font-weight:700;margin-top:12px!important}#fb.no{color:var(--no)}#fb.ok{color:var(--ok)}
+#ac{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+#en{background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;color:var(--dark);border-radius:14px;padding:clamp(20px,4vw,40px);max-width:1000px;width:100%;box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#en h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 8px}
+#en section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 32px;margin:26px 0}
+#en #es{font-size:20px;margin:0}#sv{margin:6px 0 10px;font-weight:700}#sv.ok{color:var(--ok)}#sv.no{color:var(--no)}#en h3{margin:0 0 6px;font-size:21px;border-top:6px solid var(--c);padding-top:10px}#en ol{margin:0;padding-inline-start:22px}
+</style>
+<div id="lo" hidden>
+<div id="pl"><p id="cp"></p><div class="ct"><button id="bp">השהיה</button><button id="br">לתחילת הקטע</button><button id="bv">קול: פועל</button></div></div>
+<div id="qu" hidden><h2 id="qt" tabindex="-1"></h2><p id="qh"></p><div id="op"></div><p id="fb" aria-live="polite"></p><div id="ac"><button class="pr" id="nx" hidden>לקטע הבא</button><button class="gh" id="rw">צפייה חוזרת בקטע</button></div></div>
+</div>
+<div id="en" hidden><h2 id="et" tabindex="-1">סיימתם!</h2><p id="es"></p><p id="sv" role="status"></p><button class="gh" id="re" type="button" hidden>שליחה חוזרת</button>
+<section><div style="--c:#0b4f7c"><h3>ערכים והתנהגות</h3><ol><li>נכנסים ליומן מחנך, ובוחרים כיתה ומחצית א׳</li><li>ציונים, ואז הזנת הערות לתעודה</li><li>ממלאים הערכה וקריטריונים בחמישה ערכים</li><li>לוחצים על שמירה כל כמה דקות</li></ol></div>
+<div style="--c:#f2b63d"><h3>ציונים</h3><ol><li>נכנסים ליומן מורה מקצועי, ובוחרים מקצוע ומחצית א׳</li><li>ציונים, ואז הזנת ציונים תקופתיים</li><li>ממלאים ציון והשקעה מ-5 עד 10</li><li>לוחצים על שמירת שינויים</li><li>עוברים למקצוע הבא</li></ol></div>
+<div style="--c:#8cc490"><h3>הערכה טובה</h3><ol><li>בערך משפט וחצי</li><li>משהו חיובי על התלמיד</li><li>משהו שהוא יכול לשפר</li></ol></div></section>
+<button class="pr" id="ag">מורה נוסף</button></div>
+</main>
+<footer style="text-align:center;padding:4px 16px 16px;font-size:15px;color:#3f4b5c">© 2026 נועם טודר</footer>
+<script>
+// כתובת השמירה: מדביקים כאן את הכתובת שמסתיימת ב-/exec
+const SAVE_URL='https://script.google.com/macros/s/AKfycbycoagP2jjZHvSVGFk-xr84nW5e0iJYNxvBvgDBXwrjoVMs4FDBbaTXNrpb0IkWhuno/exec';
+{
+const $=i=>document.getElementById(i);
+const P='<svg viewBox="0 0 40 40"><path d="M10 4h20v12H10z" fill="#fff" stroke="#444" stroke-width="2"/><path d="M3 14h34v16H3z" fill="#5b6472"/><path d="M10 23h20v13H10z" fill="#fff" stroke="#444" stroke-width="2"/></svg>';
+const D='<svg viewBox="0 0 40 40"><path d="M8 3h17l8 8v26H8z" fill="#fff" stroke="#555" stroke-width="2"/><path d="M13 16h15M13 22h15M13 28h15" stroke="#888" stroke-width="2"/></svg>';
+const LI=[['Brother MFC-L2800DW Printer'],['Fax'],['Microsoft Print to PDF'],['Microsoft XPS Document Writer'],['מדפסת חוברות A3'],['מדפסת חוברות A4'],['מדפסת צבע חדשה'],['מורים שחור לבן',1],['מכונת צבע..',1],['שחור לבן'],['שלח אל OneNote 16']];
+const SE=[['הדפס את כל העמודים','המסמך כולו'],['הדפסה בשני צדדים','הפוך עמודים בצד הארוך'],['נאסף','1,2,3   1,2,3   1,2,3'],['כיוון הדפסה לאורך'],['A4','21 ס"מ x 29.7 ס"מ'],['שוליים רגילים'],['עמוד אחד לגיליון']];
+const li=i=>[790,384+i*49,500,49],se=i=>[800,440+i*68,490,62];
+const px=([x,y,w,h])=>`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+$('ms').innerHTML=`<div class="pv"></div><div class="sb">${['מידע','חדש','פתח','שמור','שמור בשם','הדפס','שתף','יצא','סגור'].map(t=>`<span${t=='הדפס'?' class="cur"':''}>${t}</span>`).join('')}</div><h2>הדפס</h2>
+<div style="${px([1150,110,140,140])};border:2px solid #aaa;display:grid;place-content:center;justify-items:center;gap:8px"><span style="width:58px">${P}</span>הדפס</div>
+<div style="right:470px;top:126px">עותקים:</div><div id="cn" style="${px([880,118,150,46])};border:2px solid #aaa;padding:6px 12px">1</div>
+<h3 style="top:266px">מדפסת</h3><div class="bx" style="${px([800,312,490,66])}">${P}<span><span id="pn"></span><small>מוכן</small></span></div>
+<h3 style="top:390px">הגדרות</h3>${SE.map(([a,b],i)=>`<div class="bx" style="${px(se(i))}">${D}<span>${a}${b?`<small>${b}</small>`:''}</span></div>`).join('')}
+<div id="ls">${LI.map(([a,e],i)=>`<div class="li${e?' er':''}" style="${px(li(i))}">${P}<span dir="auto">${a}<small dir="rtl">${e?'שגיאה - מוחק - לא מקוון: 1 מסמך בהמתנה':'מוכן'}</small></span></div>`).join('')}</div>`;
+
+const dl=(x,y,w,h)=>[373+x*1.9,31+y*1.9,w*1.9,h*1.9];
+const T=(x,y,t,c='')=>`<i class="${c}" style="left:${x}px;top:${y}px">${t}</i>`,B=(x,y,w,h,t='',c='b')=>`<i class="${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${t}</i>`;
+$('dg').innerHTML='<div>'+B(0,0,447,30,'','" style="background:#e6f4f1;')+T(9,8,'KONICA MINOLTA C650iSeriesPCL User Authentication/Account Track')+T(427,6,'✕')+B(16,45,194,236,'','x')+B(229,45,194,236,'','x')
++T(25,38,'<span style="background:#f0f0f0">User Authentication</span>')+T(238,38,'<span style="background:#f0f0f0">Account Track</span>')+B(30,63,13,13,'','o')+T(48,62,'Public User','g')+B(30,87,13,13,'','o')+T(48,86,'Recipient User','g')
++T(58,116,'User Name','g')+B(58,133,137,21,'user','f g')+T(58,162,'Password','g')+B(58,179,137,21,'','f g')+B(25,217,147,20,'Server Setting...','b g')+T(258,62,'Department Name')+B(258,79,137,22,'','f')+T(258,107,'Password')+'<i id="cd" class="f" style="left:258px;top:124px;width:137px;height:24px"></i>'
++B(290,290,132,22,'Verify')+T(41,325,'Enable Single Sign-On functionality for printing functions','g')+B(25,325,13,13,'','x')+B(12,413,423,1,'','x')+B(190,427,73,21,'OK')+B(272,427,73,21,'Cancel')+B(354,427,73,21,'Help')+'</div>';
+const R={st:[1262,842,314,80],cnt:[890,66,165,108],row:[5,608,1185,210],dup:[858,614,160,200],fin:[1026,614,162,180],qs:[1130,496,256,110],rs:[312,842,216,80],ap:[1238,756,160,62],bk:[708,72,160,174],on:[62,244,82,80],ri:[356,636,274,64],ce:[700,528,318,76],pa:[1046,344,320,110],ok:[1272,714,94,92],hd:[360,66,520,106],sel:[800,312,490,66],cop:[870,110,260,62],prb:[1150,110,140,140],fi:[1326,384,274,53]};
+
+const TB=[[8,618,162,150],[180,618,162,150],[352,618,160,150],[524,618,158,150],[692,618,156,150],[858,618,158,150],[1026,618,160,150]];
+const el=(c,[x,y,w,h],t='')=>`<i class="${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${t}</i>`;
+const lb=(x,y,t,z=24)=>`<i class="lb" style="left:${x}px;top:${y}px;font-size:${z}px">${t}</i>`;
+const sv=(w,b)=>`<svg width="${w}" height="52" viewBox="0 0 ${w} 52">${b}</svg>`;
+const sh=(x,y,t='',w=26,h=34)=>`<path d="M${x} ${y}h${w}v${h}h${-w}z" fill="#fff" stroke="#14203f" stroke-width="3"/><text x="${x+w/2}" y="${y+h/2+6}" text-anchor="middle" font-size="18" font-weight="800" font-family="Arial" fill="#14203f">${t}</text>`;
+const two=(x)=>`<path d="M${x} 6h30v28l-12 12h-18z" fill="#fff" stroke="#14203f" stroke-width="3"/><path d="M${x+30} 34h-12v12" fill="#c3cbdc" stroke="#14203f" stroke-width="2"/><text x="${x+9}" y="24" font-size="17" font-weight="800" font-family="Arial">1</text><text x="${x+18}" y="33" font-size="15" font-weight="800" font-family="Arial">2</text>`;
+const one=x=>sh(x,4,'1')+sh(x+18,14,'2'),ar=x=>`<path d="M${x} 18l12 9-12 9z" fill="#1f6fd0"/>`;
+const ln=(x,y,w,n)=>Array.from({length:n},(_,j)=>`<path d="M${x} ${y+j*7}h${w}" stroke="#14203f" stroke-width="2.5"/>`).join('');
+const pic=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#7fd0ea" stroke="#14203f" stroke-width="2"/><path d="M${x+1} ${y+h-1}l${w*.35} ${-h*.55} ${w*.25} ${h*.3} ${w*.15} ${-h*.2} ${w*.22} ${h*.45}z" fill="#2c8a5a"/>`;
+const sw=(...c)=>c.map((f,j)=>`<rect x="${4+(j%2)*22}" y="${4+(j>>1)*22}" width="22" height="22" fill="${f}"/>`).join('');
+const IC={txt:sv(46,sh(6,3,'',34,46)+ln(12,14,22,5)),mix:sv(60,`<path d="M4 8h24l2 3 2-3h24v36h-24l-2 3-2-3h-24z" fill="#fff" stroke="#14203f" stroke-width="3"/>`+pic(9,15,16,18)+ln(35,16,16,4)),img:sv(60,`<path d="M4 8h24l2 3 2-3h24v36h-24l-2 3-2-3h-24z" fill="#fff" stroke="#14203f" stroke-width="3"/>`+pic(9,14,16,24)+pic(35,14,16,24)),dm:sv(46,sh(6,3,'A',34,46)),cp:sv(60,sh(4,4,'',30,36)+sh(20,12,'',30,36)),pt:sv(46,sh(6,3,'',34,46)+pic(11,9,24,14)+ln(12,30,22,3)),ph:sv(60,pic(5,8,48,36)),mp:sv(60,`<rect x="4" y="6" width="50" height="38" fill="#e3f4ff" stroke="#14203f" stroke-width="3"/><path d="M10 26h38M20 12v26M36 12v26" stroke="#14203f" stroke-width="3"/>`),
+ac:sv(54,`<rect x="3" y="3" width="26" height="26" fill="#222"/><g transform="translate(16 14) scale(.8)">${sw('#35a7e0','#e34aa0','#f2d21b','#222')}</g>`),fc:sv(54,sw('#35a7e0','#e34aa0','#f2d21b','#222')),bk:sv(54,'<rect x="4" y="4" width="44" height="44" fill="#1b1b1b"/>'),tc:sv(54,'<rect x="4" y="4" width="44" height="22" fill="#e0402f"/><rect x="4" y="26" width="44" height="22" fill="#222"/>'),sc:sv(54,'<rect x="4" y="4" width="22" height="44" fill="#e0402f"/><rect x="26" y="4" width="22" height="44" fill="#f2b98a"/>'),
+s11:sv(118,one(2)+ar(52)+one(68)),s12:sv(108,one(2)+ar(52)+two(70)),s21:sv(108,two(4)+ar(42)+one(60)),s22:sv(100,two(4)+ar(44)+two(64)),
+n1:sv(66,sh(4,8,'1')+sh(36,8,'2')),n2:sv(66,`<path d="M6 8h54v36h-54zM33 8v36" fill="#fff" stroke="#14203f" stroke-width="3"/><text x="13" y="33" font-size="20" font-weight="800">1</text><text x="41" y="33" font-size="20" font-weight="800">2</text>`),n4:sv(50,`<path d="M6 4h38v44h-38zM25 4v44M6 26h38" fill="#fff" stroke="#14203f" stroke-width="3"/><g font-size="15" font-weight="800"><text x="11" y="21">1</text><text x="30" y="21">2</text><text x="11" y="42">3</text><text x="30" y="42">4</text></g>`),n8:sv(50,'<path d="M10 3h32v46h-32zM26 3v46M10 14.5h32M10 26h32M10 37.5h32" fill="#fff" stroke="#14203f" stroke-width="3"/>'),
+g:sv(120,sh(4,4,'1')+sh(20,14,'1')+sh(64,4,'2')+sh(80,14,'2')),m:sv(120,sh(4,4,'1')+sh(20,14,'2')+sh(64,4,'1')+sh(80,14,'2')),of:sv(60,sh(4,4,'',26,22)+sh(20,12,'',26,22)+sh(6,24,'',26,22)),
+c1:sv(50,sh(6,4,'',36,44)+'<path d="M12 11h9" stroke="#d99a00" stroke-width="6"/>'),c2:sv(50,sh(6,4,'',36,44)+'<path d="M13 9v10M13 32v10" stroke="#d99a00" stroke-width="6"/>'),bo:sv(60,'<path d="M4 8q14-5 26 3q12-8 26-3v34q-14-4-26 4q-12-8-26-4zM30 11v35" fill="#fff" stroke="#14203f" stroke-width="3"/>')};
+const bt=(R,t,ic='',c='')=>el('btn '+c,R,`<span>${t}</span>${ic?IC[ic]:''}`);
+const okc=el('rd',[1206,548,92,92],'בטל')+el('rd',[1310,548,92,92],'אישור'),cl=x=>el('rd',[x,556,88,88],'סגור');
+const M={
+oT:[40,84,470,86],oM:[40,184,470,86],oC:[40,484,470,86],
+cA:[195,84,440,76],cF:[195,170,440,76],cB:[195,256,440,76],
+pA:[45,128,310,76],p1:[430,128,300,76],p2:[430,222,300,76],p3:[430,316,300,76],pH:[750,128,300,76],
+z:i=>[42+i*121,372,113,136],
+d:i=>[45,150+i*96,350,82],n:i=>[850,150+i*96,250,82],
+f:i=>[45,150+i*96,350,82],s:i=>[440,186+i*90,300,76],ok:[1310,548,92,92]};
+const PP={
+orig:()=>el('tab',TB[0])+el('box',[12,44,1190,560])+bt(M.oT,'טקסט','txt')+bt(M.oM,'טקסט/תמונה\nמודפסים','mix','sel')+bt([40,284,470,86],'תמונה מודפסת','img')+bt([40,384,470,86],'מקור סיכות','dm')+bt(M.oC,'נייר מועתק','cp')+bt([540,184,450,86],'נייר תמונה\nטקסט/תמונה','pt')+bt([540,284,450,86],'תמונה\nנייר תמונה','ph')+bt([540,384,450,86],'מפה','mp')+cl(1090),
+color:()=>el('tab',TB[1])+el('box',[170,44,930,560])+bt(M.cA,'צבע אוטומטי','ac')+bt(M.cF,'צבע מלא','fc')+bt(M.cB,'שחור','bk','sel')+bt([195,342,440,76],'2 צבעים (עדיפות טקסט)','tc')+bt([195,428,440,76],'2 צבעים (עדיפות תמונה)','tc')+bt([195,514,440,76],'צבע יחיד','sc')+cl(985),
+dens:()=>el('tab',TB[2])+el('box',[330,270,1080,330])+['#fff','#e2e5ea','#c5cad4','#a5abb8','#858c9c','#666d7e','#474d5c','#292d38','#0c0d12'].map((c,i)=>el(i==4?'btn sel':'btn',[368+i*112,356,92,100])+`<i style="left:${378+i*112}px;top:366px;width:72px;height:80px;background:${c}"></i>`).join('')+lb(394,312,'-4')+lb(852,312,'0')+lb(1290,312,'+4')+lb(388,474,'בהיר',28)+lb(836,474,'רגיל',28)+lb(1290,474,'כהה',28)+okc,
+paper:()=>el('tab',TB[3])+el('box',[12,74,1388,530])+el('grp',[30,108,1040,470])+bt(M.pA,'אוטומטי')+bt(M.p1,'<b dir="ltr">1 &nbsp; A4</b>')+bt(M.p2,'<b dir="ltr">2 &nbsp; A3</b>')+bt(M.p3,'<b dir="ltr">3 &nbsp; A4</b>','','sel')+bt(M.pH,'<b dir="ltr">A3</b> ידני')+bt([1100,150,280,76],'הגדרת המגש')
+ +'<svg viewBox="0 0 330 300" style="position:absolute;left:55px;top:236px;width:330px;height:300px"><path d="M40 60h90V20h130v240H40z" fill="#5b6472"/><path d="M42 96-6 74M42 128-6 106" stroke="#5b6472" stroke-width="14"/><g stroke="#14203f" stroke-width="2.5" font-family="Arial" font-weight="800" font-size="22"><path d="M130 130h130v36H130zM130 170h130v36H130z" fill="#fff"/><path d="M130 210h130v54H130z" fill="#f2c200"/><path d="M262 160l54-14v12l-54 14z" fill="#f3b6b0"/><g stroke="none" fill="#14203f"><text x="140" y="156">1</text><text x="140" y="196">2</text><text x="140" y="244">3</text></g></g></svg>'+lb(470,430,'נייר רגיל')+lb(470,468,'<span dir="ltr">60-90 g/m²</span>')+cl(1290),
+zoom:()=>el('tab',TB[4])+el('box',[20,74,1384,530])+bt([45,120,220,72],'אוטומטי','','c')+el('rd',[400,122,68,68],'−')+el('btn',[490,112,300,88],'').replace('class="btn"','class="btn" data-k')+`<i style="left:490px;top:112px;width:300px;height:88px;background:#111;color:#fff;justify-content:center;font-size:46px;border-radius:6px"><span dir="ltr">100.0 %</span></i>`+el('rd',[812,122,68,68],'+')+lb(545,210,'<span dir="ltr">25.0% - 400.0%</span>')+bt([490,256,300,64],'מינימאלי','','c')+bt([930,120,190,72],'ידני','','c')+el('grp',[30,350,1112,180])
+ +[['50.0%',''],['70.7%','A3 ▸ A4\nB4 ▸ B5'],['81.6%','B4 ▸ A4'],['86.6%','A3 ▸ B4\nA4 ▸ B5'],['100.0%','x1.0'],['115.4%','B4 ▸ A3\nB5 ▸ A4'],['122.4%','A4 ▸ B4'],['141.4%','A4 ▸ A3\nB5 ▸ B4'],['200.0%','']].map(([a,b],i)=>el('btn c'+(i==4?' sel':''),M.z(i),`<span dir="ltr" style="font-size:21px;line-height:1.35"><b>${a}</b>\n${b}</span>`)).join('')+['400.0%','200.0%','50.0%'].map((t,i)=>bt([1180,120+i*72,200,58],`<span dir="ltr">${t}</span>`,'','c')).join('')+bt([1180,366,200,90],'קבע זום','','c')+okc,
+dup:()=>el('tab',TB[5])+el('box',[20,74,1384,530])+lb(200,108,'מקור ‹ פלט')+el('grp',[34,140,372,400])+[['חד צדדי ‹\nחד צדדי','s11'],['חד צדדי ‹\nדו צדדי','s12'],['דו צדדי ‹\nחד צדדי','s21'],['2 צד ‹ 2 צד','s22']].map(([t,c],i)=>bt(M.d(i),t,c,i?'':'sel')).join('')+lb(560,108,'מיקום כריכה')+el('grp',[424,140,400,400])+[0,1,2,3].map(i=>[0,1].map(j=>bt([436+j*196,150+i*96,180,82],['אוט׳','כרוך שמאל','כריכה ימנית','כרוך מעלה'][i],'','dim c')).join('')).join('')+lb(1020,108,'שלב')+el('grp',[839,140,272,400])+[['כבוי','n1'],['2 ב-1','n2'],['4 ב-1','n4'],['8 ב-1','n8']].map(([t,c],i)=>bt(M.n(i),t,c,i?'':'sel')).join('')+bt([1130,140,254,120],'כיוון מקור','','c')+okc,
+fin:()=>el('tab',TB[6])+el('box',[20,74,1384,530])+lb(240,108,'קבוצה/מיון')+el('grp',[34,140,372,304])+bt(M.f(0),'אוטומטי','m','sel')+bt(M.f(1),'קבוצה','g')+bt(M.f(2),'מיון','m')+bt([45,456,350,78],'היסט','of')+lb(660,108,'הידוק')+el('grp',[424,140,660,400])+bt(M.s(0),'כבוי','','sel')+bt(M.s(1),'פינה','c1')+bt(M.s(2),'מיקום 2','c2')+bt([590,462,300,64],'הגדרת מיקום','','dim c')+bt([1110,140,274,120],'קפל/כרוך\nכבוי','bo')+okc};
+// ציורים לקטעים של נייר ותקלות
+const FL='<path d="M0 760h1600v178H0z" fill="#c3d2de"/>';
+const RM=(x,y,w=230,h=74)=>`<g transform="translate(${x} ${y})"><path d="M0 0l40-30h${w}l-40 30z" fill="#fff" stroke="#14203f" stroke-width="4"/><path d="M${w} 0l40-30v${h}l-40 30z" fill="#c9d6e6" stroke="#14203f" stroke-width="4"/><path d="M0 0h${w}v${h}H0z" fill="#f7fafc" stroke="#14203f" stroke-width="4"/><path d="M0 22h${w}v30H0z" fill="#0b4f7c"/><text x="${w/2}" y="45" text-anchor="middle" font-size="24" fill="#fff">A4</text></g>`;
+const MC=(x,y,op='')=>`<g transform="translate(${x} ${y})"><path d="M-150 150l150 60M-150 280l150 60" stroke="#5b6472" stroke-width="26" stroke-linecap="round"/><path d="M0 60h440v590H0z" fill="#4a5262" stroke="#14203f" stroke-width="5"/><path d="M-10 0h460v70H-10z" fill="#e9edf2" stroke="#14203f" stroke-width="5"/><path d="M250 84h170l14 84H264z" fill="#4fa8e8" stroke="#14203f" stroke-width="5"/><g fill="#e9edf2" stroke="#14203f" stroke-width="4"><path d="M20 330h400v74H20zM20 414h400v74H20zM20 498h400v134H20z"/></g><path d="M180 362h80M180 446h80M180 560h80" stroke="#14203f" stroke-width="10" stroke-linecap="round"/>${op}</g>`;
+const OK=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="52" fill="#1f7a50"/><path d="M-24 2l17 18 32-38" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>`,NO=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="52" fill="#b83232"/><path d="M-20-20l40 40M20-20l-40 40" stroke="#fff" stroke-width="13" stroke-linecap="round"/></g>`;
+const svg=b=>`<svg viewBox="0 0 1600 938">${FL}${b}</svg>`;
+const bar='<path d="M0 826h1600v112H0z" fill="#eef1f6"/><path d="M30 838h170v88H30zM216 838h170v88H216z" fill="#d9e0ec"/><path d="M85 884l30-26 30 26M95 880v26h40v-26" fill="none" stroke="#5a6078" stroke-width="5"/><path d="M296 858h34v46h-34zM290 881h-34m12-11l-12 11 12 11" fill="none" stroke="#5a6078" stroke-width="5"/><text x="560" y="892" text-anchor="middle" font-size="30" fill="#8b93a7">איפוס</text><path d="M990 838h240v88H990z" fill="#d79ac9"/><text x="1110" y="892" text-anchor="middle" font-size="32" fill="#fff">עצור</text><path d="M1262 838h314v88h-314z" fill="#2f9fc4"/><text x="1419" y="892" text-anchor="middle" font-size="32" fill="#fff">התחל</text>';
+const card=(x,n,t,b)=>`<rect x="${x}" y="70" width="720" height="800" rx="34" fill="#fff" stroke="#14203f" stroke-width="6"/>${b}<circle cx="${x+632}" cy="158" r="56" fill="#0b4f7c"/><text x="${x+632}" y="182" text-anchor="middle" font-size="68" fill="#fff">${n}</text><text x="${x+360}" y="815" text-anchor="middle" font-size="68" fill="#0b4f7c">${t}</text>`;
+// חלון ההדפסה של Chrome
+const ct=(x,y,t,z=30,f='#1f2328',a='start')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" style="font-weight:500" text-anchor="${a}">${t}</text>`;
+const cs=([x,y,w,h],l,t,ic='')=>ct(640,y+40,l)+`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#fff" stroke="#9aa0a6" stroke-width="2.5"/>`+ct(x+w-(ic?62:20),y+40,t,28)+(ic?`<g transform="translate(${x+w-50} ${y+13}) scale(.9)"><path d="M10 0h20v10H10z" fill="#5f6368"/><path d="M2 12h36v16H2z" fill="#5f6368"/><path d="M10 22h20v14H10z" fill="#fff" stroke="#5f6368" stroke-width="3"/></g>`:'')+(w>200?`<path d="M${x+18} ${y+25}h18l-9 11z" fill="#5f6368"/>`:'');
+const key=(x,t,w)=>`<g transform="translate(${x} 330)"><rect y="10" width="${w}" height="190" rx="24" fill="#8b93a7"/><rect width="${w}" height="184" rx="24" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="${w/2}" y="118" text-anchor="middle" font-size="76" fill="#14203f">${t}</text></g>`;
+// המגירה התחתונה
+const stk=(a,d)=>`<g class="${d?'in':''}"><path d="M${a[0]} 290H${a[1]}L${a[2]} 570H${a[3]}z" fill="#fff" stroke="#14203f" stroke-width="5"/><path d="M${a[3]} 570H${a[2]}v64H${a[3]}z" fill="#dfe5ee" stroke="#14203f" stroke-width="5"/><path d="M${a[3]+4} 590H${a[2]-4}M${a[3]+4} 612H${a[2]-4}" stroke="#9fb0c4" stroke-width="4"/></g>`;
+const SR=[850,1210,1268,846],SL=[390,750,754,332];
+const lct=(R,L,ex='')=>svg(`<path d="M300 20h1000v210H300z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M300 124h1000" stroke="#14203f" stroke-width="5"/><path d="M700 72h200M700 158h200" stroke="#2a2731" stroke-width="14" stroke-linecap="round"/><path d="M360 190h880v50H360z" fill="#1d1b22"/><path d="M380 220h840l95 440H285z" fill="#4a4653" stroke="#14203f" stroke-width="6"/><path d="M800 222v438" stroke="#827c8b" stroke-width="16"/>${L?stk(SL,L==2):''}${R?stk(SR,R==2):''}<path d="M250 660h1100v180H250z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M640 750h320" stroke="#2a2731" stroke-width="26" stroke-linecap="round"/>${ex}`);
+const {SC,PV,PK,MI,MR,PR,SB,ZT,DI,SV1,SV2,CO,CW,CG,CE,LO,GI,FB,DG}=(()=>{
+// מסכי משו"ב מצוירים מחדש. אין כאן שמות של תלמידים אמיתיים
+const T=(x,y,t,z=30,f='#23304a',a='start',w=500)=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" text-anchor="${a}" style="font-weight:${w}">${t}</text>`;
+const R=(x,y,w,h,f,q=0,k='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${k?`stroke="${k}" stroke-width="2.5"`:''}/>`;
+const B=(b,t,f='#3f4db5',c='#fff',z=27)=>R(b[0],b[1],b[2],b[3],f,b[3]/2)+T(b[0]+b[2]/2,b[1]+b[3]/2+z*.36,t,z,c,'middle',700);
+const wrap=b=>`<svg viewBox="0 0 1600 938"><path d="M0 0h1600v938H0z" fill="#f7f8fa"/>${b}</svg>`;
+const top=t=>R(0,0,1600,72,'#4267ae')+T(1566,48,'משו״ב - '+t,32,'#fff','start',700);
+const MI=['איתור תלמיד','כרטיס תלמיד','ישיבות פדגוגיות','יומן מחנך','יומן מורה מקצועי','יומן מקצוע','דוחות'],MR=j=>[1296,152+j*70,296,62];
+const side=a=>R(1288,72,312,866,'#e3e6eb')+R(1288,84,312,60,'#4267ae')+T(1572,124,'נתוני תלמידים',29,'#fff','start',700)+MI.map((t,j)=>(j==a?R(...MR(j),'#4267ae',6):'')+T(1572,152+j*70+41,t,28,j==a?'#fff':'#35558f','start',a==j?700:500)).join('');
+const sel=(x,y,w,t)=>R(x,y,w,58,'#fff',8,'#b4bdca')+T(x+w-18,y+39,t,28)+`<path d="M${x+16} ${y+24}h20l-10 12z" fill="#5a6780"/>`;
+const rad=(x,y,t,on)=>`<circle cx="${x}" cy="${y}" r="14" fill="#fff" stroke="${on?'#e0a000':'#5a6780'}" stroke-width="4"/>${on?`<circle cx="${x}" cy="${y}" r="7" fill="#e0a000"/>`:''}`+T(x-30,y+10,t,29);
+const SB=[830,700,400,66],PR=[800,570,430,58];
+const pick=(a,h,one,btn)=>wrap(top(a==3?'יומן מחנך':'יומן מורה מקצועי')+side(a)+R(620,110,640,690,'#fff',10,'#d5dae2')+T(1230,170,h,36,'#23304a','start',700)+one+rad(1216,370,'מתחילת השנה')+rad(1216,430,'בחירת תקופת לימוד',1)+rad(1216,490,'בחירת טווח תאריכים')+T(1230,552,'תקופת לימוד:',27,'#23304a','start',700)+sel(...PR.slice(0,3),'מחצית א׳')+B(SB,btn));
+const TB=['ראשי','מידע כללי','התנהגות','ציונים','ניהול למידה','הערות מעקב'],TX=[1030,890,720,560,390,190],ZT=[494,88,132,56];
+const tabs=(n,x1=1566)=>R(0,72,1600,88,'#fff')+`<path d="M0 160h1600" stroke="#d5dae2" stroke-width="3"/>`+T(x1,126,n,32,'#23304a','start',700)+`<g transform="translate(${GI[0]+30} ${GI[1]+30})"><circle r="26" fill="#eef1f6"/><path d="M-12-4a13 13 0 0 1 23-4M12 4a13 13 0 0 1-23 4" fill="none" stroke="#23304a" stroke-width="4.5"/><path d="M14-16v11H3zM-14 16V5h11z" fill="#23304a"/></g>`+TB.map((t,j)=>T(TX[j],124,t+(j?' ▾':''),28,'#23304a','middle')).join('');
+const GI=[1210,86,60,60],DI=j=>[330,176+j*62,400,56];
+const drop=(L)=>R(320,166,420,L.length*62+20,'#fff',10,'#9fb0c4')+L.map((t,j)=>t?T(712,214+j*62,t,28):R(430,194+j*62,280,20,'#e0e5ec',10)).join('');
+const PE=(x,y)=>`<path d="M${x} ${y}l4-14 24-24 10 10-24 24z" fill="#23304a"/>`,MG=(x,y)=>`<circle cx="${x+12}" cy="${y-20}" r="11" fill="none" stroke="#23304a" stroke-width="5"/><path d="M${x+20} ${y-11}l12 12" stroke="#23304a" stroke-width="6" stroke-linecap="round"/>`;
+const NM=['תלמיד א׳','תלמיד ב׳','תלמיד ג׳','תלמיד ד׳','תלמיד ה׳','תלמיד ו׳'];
+// עמודה: [כותרת, רוחב, סוג, ערכים]
+const tbl=(x1,y,cols,n=6,rh=74)=>{let x=x1,o='';const W=cols.reduce((a,c)=>a+c[1],0);o+=R(x1-W,y,W,72,'#eef1f6');for(let q=0;q<n;q++)o+=R(x1-W,y+72+q*rh,W,rh,q%2?'#fff':'#f0f1f3');for(const [h,w,k,v] of cols){o+=T(x-14,y+46,h,h.length>17?23:27,'#5a6780','start',700);for(let q=0;q<n;q++){const Y=y+72+q*rh,t=v&&v[q]||'';
+if(k=='t')o+=T(x-14,Y+rh/2+10,t,28);
+if(k=='w'||k=='n')o+=R(x-w+(k=='w'?62:w-118),Y+12,k=='w'?w-76:104,rh-24,'#fff',6,'#c7ced9')+(t?T(k=='w'?x-26:x-66,Y+rh/2+10,t,k=='w'?24:30,'#3f4db5',k=='w'?'start':'middle',700):'')+(k=='w'?PE(x-w+16,Y+rh/2+16):'');
+if(k=='g')o+=R(x-w+62,Y+12,w-76,rh-24,'#fff',6,'#c7ced9')+(t?T(x-30,Y+rh/2+10,t,30,'#3f4db5','start',700):'')+PE(x-w+16,Y+rh/2+16);
+if(k=='o')o+=R(x-w+66,Y+12,w-82,rh-24,'#fff',6,'#c7ced9')+(t?T(x-28,Y+rh/2+10,t,26,'#3f4db5','start',700):'')+MG(x-w+18,Y+rh/2+14);
+if(k=='c')o+=R(x-w+20,Y+16,w-40,rh-32,'#dfe3ea',20)+T(x-w/2,Y+rh/2+9,'העתקה',24,'#6b768c','middle')}
+o+=`<path d="M${x-w} ${y}v${72+n*rh}" stroke="#d5dae2" stroke-width="2"/>`;x-=w}return o};
+const full=(t,n,b)=>wrap(top(t)+tabs(n)+b);
+const ids=['1','2','3','4','5','6'],HR='יומן מחנך ‹ ציונים ‹ הזנת הערות לתעודה',GR='יומן מורה מקצועי ‹ ציונים ‹ הזנת ציונים תקופתיים';
+const vt=(w,a,b)=>tbl(1575,250,[['מס׳',80,'t',ids],['שם התלמיד',230,'t',NM],['14 עבודת ה׳ הערכה',520,'w',w],['01 תפילה',360,'o',a],['02 שפה מכבדת',360,'o',b]]);
+const FB=[60,180,230,54],SV1=[1330,870,230,56],SV2=[1040,860,250,60];
+const bar=(t)=>T(1560,216,'חיפוש',28,'#8a94a6')+B(FB,t,'#3f4db5','#fff',25);
+const vfull=(b='',w,a,c)=>full(HR,'כיתה ב׳2',bar('יציאה ממסך מלא')+vt(w,a,c)+B(SV1,'שמירה')+b);
+const W1=['מתפלל יפה ובכוונה. כדאי לחזק...'],GT=(g,e)=>tbl(1575,250,[['מס׳',80,'t',ids],['שם התלמיד',290,'t',NM],['ממוצע משוקלל',300,'c'],['חומש',460,'g',g],['השקעה',420,'n',e]]);
+const gfull=(g,e,b='')=>full(GR,'חומש',bar('יציאה ממסך מלא')+GT(g,e)+B([1310,860,250,60],'ביטול שינויים','#b80d1a')+B(SV2,'שמירת שינויים')+b);
+const CG=[446,250,458,516],CE=[26,250,418,516],CW=[746,250,518,516],CO=[26,250,718,516];
+const VL=[['עבודת ה׳',['תפילה','שפה מכבדת']],['אחריות',['עמידה בזמנים','ציוד אישי, סדר','וארגון','התנדבות']],['למידה',['השתתפות פעילה','וביצוע משימות','שיעורי בית']],['חברים',['יחס לחברים','עבודה בצוות']],['שותפות',['תלבושת ותקנון','פעילות ת״ת','יחס למורים','שמירה על ציוד']]],VR=j=>[1288-j*314,110,296,740];
+const five=()=>svg(VL.map(([t,l],j)=>{const [x,y,w,h]=VR(j);return R(x,y,w,h,'#fff',20,'#14203f')+R(x,y,w,96,['#0b4f7c','#2f7f96','#5f9d78','#b98a1f','#d0832b'][j],20)+T(x+w/2,y+64,t,44,'#fff','middle',700)+R(x+20,y+124,w-40,84,'#fff3d4',12,'#f2b63d')+T(x+w/2,y+177,'הערכה במילים',30,'#5b3d00','middle',700)+l.map((q,z)=>T(x+w/2,y+282+z*62,q,33,'#14203f','middle')).join('')}).join(''));
+const PG=x=>`<path d="M${x} 60h600v820H${x}z" fill="#fff" stroke="#14203f" stroke-width="6"/>`,LN=(x,y,n)=>Array.from({length:n},(_,q)=>R(x+300,y+q*50,210,16,'#aeb8c8',8)+R(x+60,y+q*50,150,16,'#d9dfe8',8)).join('');
+const PV=[830,60,600,400],PK=[830,470,600,410];
+const cardp=()=>svg(PG(830)+PG(170)+R(860,96,540,72,'#0b4f7c',12)+T(1130,146,'ערכים והתנהגות',42,'#fff','middle',700)+LN(860,206,5)+R(860,500,540,72,'#b98a1f',12)+T(1130,550,'לימודי קודש',42,'#fff','middle',700)+LN(860,610,5)+R(200,96,540,72,'#5f9d78',12)+T(470,146,'שאר המקצועות',42,'#fff','middle',700)+LN(200,206,13));
+const num=(x,t,f)=>`<circle cx="${x}" cy="330" r="92" fill="${f}" stroke="#14203f" stroke-width="6"/>`+T(x,362,t,92,'#14203f','middle',800);
+const AW=(x,y)=>`<path d="M${x} ${y}h-130" stroke="#f2b63d" stroke-width="26" stroke-linecap="round"/><path d="M${x-120} ${y-48}l-66 48 66 48z" fill="#f2b63d"/>`;
+const scale=()=>svg([5,6,7,8,9,10].map((q,j)=>num(1330-j*212,q,['#f6c3a5','#f8d9a0','#fdebb0','#e4efb9','#c9e6b8','#a9dcb0'][j])).join('')+T(1330,500,'הכי נמוך',46,'#14203f','middle',700)+T(270,500,'הכי גבוה',46,'#14203f','middle',700)+R(520,620,560,190,'#fff',24,'#b83232')+T(800,735,'לא 100',76,'#b83232','middle',800)+NO(1080,625));
+const avg=()=>svg(R(1000,240,440,430,'#fff',28,'#14203f')+T(1220,350,'ממוצע',56,'#14203f','middle',700)+T(1220,540,'73',150,'#0b4f7c','middle',800)+AW(925,460)+R(160,240,440,430,'#fff',28,'#1f7a50')+T(380,350,'בתעודה',56,'#14203f','middle',700)+T(380,540,'8',150,'#1f7a50','middle',800)+OK(600,245));
+const two2=()=>svg([[840,'ציון','התוצאה בפועל','ממוצע המבחנים','ודפי העבודה','8','#0b4f7c'],[40,'השקעה','איך המורה רואה','את התלמיד:','כמה הוא מתאמץ','9','#b98a1f']].map(([x,t,a,b,c,n,f])=>R(x,70,720,800,'#fff',34,'#14203f')+T(x+360,190,t,84,f,'middle',800)+`<circle cx="${x+360}" cy="370" r="120" fill="${f}"/>`+T(x+360,416,n,130,'#fff','middle',800)+[a,b,c].map((q,z)=>T(x+360,590+z*76,q,52,'#14203f','middle')).join('')).join(''));
+const good=()=>svg(R(180,110,1240,300,'#e3f6ea',26,'#1f7a50')+T(1370,190,'משהו חיובי',46,'#1f7a50','start',800)+T(1370,300,'מתפלל יפה, ועונה אמן בקול ובשמחה.',54,'#14203f')+R(180,500,1240,300,'#fff3d4',26,'#d0832b')+T(1370,580,'משהו שאפשר לשפר',46,'#8a5200','start',800)+T(1370,690,'כדאי לחזק את ההגעה בזמן לתפילה.',54,'#14203f'));
+const DG=[850,640,150,60];
+const swd=()=>gfull(['8'],['9'],R(0,0,1600,938,'#000000aa')+R(540,150,560,600,'#fff',12)+R(540,150,560,80,'#4267ae',12)+T(1070,204,'בחירת קבוצה',38,'#fff','start',700)+T(1070,290,'חיפוש קבוצה:',28,'#23304a','start',700)+sel(580,310,490,'נביא')+rad(1050,430,'בחירת תקופת לימוד',1)+T(1070,500,'תקופת לימוד:',28,'#23304a','start',700)+sel(580,520,490,'מחצית א׳')+B(DG,'אישור')+B([680,640,150,60],'ביטול','#b80d1a'));
+const LO=[300,398,330,300];
+const SC={
+card:cardp,five,scale,avg,two:two2,good,
+menu:()=>wrap(top('לוח מידע')+side(-1)+R(640,120,610,300,'#fff',12,'#d5dae2')+T(1220,176,'גישה מהירה',36,'#23304a','start',700)+R(40,120,560,300,'#fff',12,'#d5dae2')+T(570,176,'תמונת מצב',36,'#23304a','start',700)+R(640,460,610,300,'#fff',12,'#d5dae2')+T(1220,516,'לוח מודעות',36,'#23304a','start',700)),
+pick1:()=>pick(3,'בחירת כיתה עבור יומן מחנך',sel(1010,200,220,'ב׳')+sel(1010,274,220,'2'),'עבור ליומן המחנך'),
+nav1:()=>full('יומן מחנך','כיתה ב׳2',drop(['','','הזנת הערות לתעודה',''])),
+warn:()=>wrap(top(HR)+side(3)+R(30,96,1230,96,'#fff44d',4)+T(1236,156,'לתשומת לבך! יש ללחוץ על כפתור שמירה. הנתונים לא נשמרים תוך כדי הקלדה!',31,'#111','start',700)+B([1050,220,200,60],'שמירה')+B([720,220,310,60],'הזנת ערך אחיד לכולם')+T(1240,344,'חיפוש',28,'#8a94a6')+B([60,306,250,56],'מעבר למסך מלא','#3f4db5','#fff',26)+tbl(1255,390,[['מס׳',70,'t',ids],['שם התלמיד',210,'t',NM],['14 עבודת ה׳ הערכה',550,'w'],['01 תפילה',370,'o']])),
+val:()=>vfull(),val1:()=>vfull('',W1,['ראוי לשבח'],['ראוי לשבח']),
+resp:()=>full(HR,'כיתה ב׳2',bar('יציאה ממסך מלא')+tbl(1575,250,[['מס׳',80,'t',ids],['שם התלמיד',230,'t',NM],['15 אחריות הערכה',520,'w'],['03 עמידה בזמנים',360,'o'],['04 ציוד אישי סדר וארגון',360,'o']])+B(SV1,'שמירה')),
+opt:()=>vfull(R(...LO,'#fff',10,'#4267ae')+OPT.map((t,j)=>(j?'':R(LO[0]+8,LO[1]+8,LO[2]-16,66,'#dfe8fb',8))+(t?T(LO[0]+LO[2]-26,LO[1]+52+j*70,t,31):R(LO[0]+130,LO[1]+34+j*70,170,20,'#dfe4ec',10))).join('')),
+pick2:()=>pick(4,'בחירת קבוצה עבור יומן מורה מקצועי',T(1230,236,'חיפוש קבוצה:',27,'#23304a','start',700)+sel(800,256,430,'חומש'),'מעבר ליומן'),
+nav2:()=>full('יומן מורה מקצועי','חומש',drop(['הזנת ציונים שוטפים','צפייה בציונים שוטפים','הזנת ציונים תקופתיים','צפייה בציונים תקופתיים','חישוב ציון'])),
+gr:()=>gfull(),gr1:()=>gfull(['8'],['9']),sw:swd
+};
+const OPT=['ראוי לשבח','משקיע','משתדל','יעד לשיפור'];
+return {SC,PV,PK,MI,MR,PR,SB,ZT,DI,SV1,SV2,CO,CW,CG,CE,LO,GI,FB,DG}})();
+const C=[
+{id:'1',n:'מבנה התעודה',k:[
+ {s:'sc',g:'card',t:'בתעודה יש שני דפים. את כל הצד הימני ממלא המחנך.',r:[PV,PK]},
+ {s:'sc',g:'card',t:'למעלה ממלאים ערכים והתנהגות, דרך יומן מחנך.',r:[PV]},
+ {s:'sc',g:'card',t:'למטה ממלאים את לימודי הקודש, דרך יומן מורה מקצועי.',r:[PK]}],
+ q:{t:'איפה ממלאים את הערכים וההתנהגות?',s:'sc',g:'card',o:["ביומן מורה מקצועי", "ביומן מחנך", "בציונים שוטפים"],a:1,h:'זה החלק העליון בצד הימני של התעודה.'}},
+{id:'2',n:'כניסה ליומן מחנך',k:[
+ {s:'sc',g:'menu',t:'נכנסים למשוב. בתפריט שבצד לוחצים על יומן מחנך.',r:[MR(3)],tap:1},
+ {s:'sc',g:'pick1',t:'בוחרים את הכיתה, ואת תקופת הלימוד: מחצית א׳.',v:'בוחרים את הכיתה, ואת תקופת הלימוד: מחצית אלף.',r:[[1000,190,240,152],PR]},
+ {s:'sc',g:'pick1',t:'לוחצים על עבור ליומן המחנך.',r:[SB],tap:1},
+ {s:'sc',g:'nav1',t:'פותחים את התפריט ציונים, ובוחרים הזנת הערות לתעודה.',r:[ZT,DI(2)]}],
+ q:{t:'רוצים למלא ערכים והתנהגות. על מה לוחצים?',s:'sc',g:'menu',b:MI.map((t,j)=>[t,MR(j),j==3]),h:'מחפשים את היומן של המחנך.'}},
+{id:'3',n:'שמירה',k:[
+ {s:'sc',g:'warn',t:'המערכת לא שומרת לבד. צריך ללחוץ על שמירה.',r:[[1050,220,200,60],[30,96,1230,96]]},
+ {s:'sc',g:'warn',t:'שומרים כל כמה דקות. אם האינטרנט נופל, מה שלא נשמר הולך לאיבוד.',r:[[1050,220,200,60]],tap:1},
+ {s:'sc',g:'warn',t:'כדי לראות יותר מהטבלה, לוחצים על מעבר למסך מלא.',r:[[60,306,250,56]],tap:1},
+ {s:'sc',g:'val',t:'במסך מלא, כפתור השמירה נמצא למטה.',r:[SV1]}],
+ q:{t:'מילאתם כמה תלמידים. על מה לוחצים כדי שהנתונים לא ילכו לאיבוד?',s:'sc',g:'warn',b:[['שמירה',[1050,220,200,60],1],['הזנת ערך אחיד לכולם',[720,220,310,60]],['מעבר למסך מלא',[60,306,250,56]],['יומן מקצוע',MR(5)]],h:'קוראים את ההודעה הצהובה.'}},
+{id:'4',n:'חמישה ערכים',k:[
+ {s:'sc',g:'five',t:'יש חמישה ערכים: עבודת השם, אחריות, למידה, חברים ושותפות.',r:[]},
+ {s:'sc',g:'five',t:'בכל ערך כותבים הערכה במילים, ומתחתיה ממלאים את הקריטריונים.',r:[[32,234,1552,84]]},
+ {s:'sc',g:'val',t:'בטבלה, כל ערך מתחיל בעמודת הערכה, ואחריה הקריטריונים שלו.',r:[CW,CO]},
+ {s:'sc',g:'resp',t:'גוללים את הטבלה שמאלה כדי להגיע לערכים הבאים.',r:[]}],
+ q:{t:'אילו קריטריונים שייכים לערך אחריות?',s:'sc',g:'val',o:["תפילה ושפה מכבדת", "יחס לחברים ועבודה בצוות", "עמידה בזמנים, ציוד אישי והתנדבות"],a:2,h:'חושבים מה מראה שהתלמיד אחראי.'}},
+{id:'5',n:'קריטריונים',k:[
+ {s:'sc',g:'val',t:'בקריטריונים לא כותבים מספרים ולא מילים משלכם.',r:[CO]},
+ {s:'sc',g:'opt',t:'בוחרים אחת מארבע האפשרויות שברשימה, למשל ראוי לשבח.',r:[LO]},
+ {s:'sc',g:'val1',t:'כך ממלאים כל קריטריון, אצל כל תלמיד.',r:[[26,322,718,74]]}],
+ q:{t:'מה ממלאים בקריטריון, למשל תפילה?',s:'sc',g:'val',o:["ציון מ-5 עד 10", "משפט במילים שלכם", "אחת מארבע האפשרויות שברשימה"],a:2,h:'בקריטריונים המערכת נותנת את האפשרויות.'}},
+{id:'6',n:'כתיבת הערכה',k:[
+ {s:'sc',g:'val1',t:'בעמודת ההערכה כותבים במילים, בערך משפט וחצי.',r:[[746,322,518,74]]},
+ {s:'sc',g:'good',t:'מתחילים במשהו חיובי על התלמיד, ומוסיפים משהו שהוא יכול לשפר.',r:[]},
+ {s:'sc',g:'good',t:'אפשר להיעזר בבינה מלאכותית בניסוח, אבל לא כותבים שם את שם התלמיד.',r:[]}],
+ q:{t:'איזו הערכה כתובה נכון?',s:'sc',g:'val',o:["תלמיד טוב.", "תמיד מאחר ולא מביא ציוד.", "עוזר לחברים בשמחה. כדאי לחזק את ההגעה בזמן."],a:2,h:'מחפשים משהו חיובי וגם משהו לשיפור.'}},
+{id:'7',n:'יומן מורה מקצועי',k:[
+ {s:'sc',g:'menu',t:'עוברים לציונים. בתפריט שבצד לוחצים על יומן מורה מקצועי.',r:[MR(4)],tap:1},
+ {s:'sc',g:'pick2',t:'בוחרים את המקצוע, ואת תקופת הלימוד: מחצית א׳.',v:'בוחרים את המקצוע, ואת תקופת הלימוד: מחצית אלף.',r:[[800,256,430,58],PR]},
+ {s:'sc',g:'pick2',t:'לוחצים על הכפתור הכחול למטה.',r:[SB],tap:1},
+ {s:'sc',g:'nav2',t:'פותחים את התפריט ציונים, ובוחרים הזנת ציונים תקופתיים.',r:[ZT,DI(2)]}],
+ q:{t:'רוצים למלא ציוני תעודה. מה בוחרים בתפריט ציונים?',s:'sc',g:'nav2',b:[['הזנת ציונים שוטפים',DI(0)],['צפייה בציונים שוטפים',DI(1)],['הזנת ציונים תקופתיים',DI(2),1],['צפייה בציונים תקופתיים',DI(3)],['חישוב ציון',DI(4)]],h:'התעודה היא על כל התקופה.'}},
+{id:'8',n:'ציון והשקעה',k:[
+ {s:'sc',g:'gr',t:'בכל מקצוע יש שתי עמודות: ציון והשקעה.',r:[CG,CE]},
+ {s:'sc',g:'two',t:'הציון הוא התוצאה בפועל, לפי המבחנים ודפי העבודה.',r:[[840,70,720,800]]},
+ {s:'sc',g:'two',t:'ההשקעה היא איך אתם רואים את התלמיד, וכמה הוא מתאמץ.',r:[[40,70,720,800]]},
+ {s:'sc',g:'gr1',t:'בלימודי קודש כותבים גם הערכה במילים.',r:[]}],
+ q:{t:'תלמיד מתאמץ מאוד, אבל הממוצע שלו נמוך. איפה רואים את המאמץ שלו?',s:'sc',g:'gr',o:["בעמודת השקעה", "בעמודת הציון", "אין לזה מקום בתעודה"],a:0,h:'הציון הוא רק התוצאה בפועל.'}},
+{id:'9',n:'מ-5 עד 10',k:[
+ {s:'sc',g:'scale',t:'בתעודה הציונים הם מ-5 עד 10, ולא עד 100.',v:'בתעודה הציונים הם מחמש עד עשר, ולא עד מאה.',r:[]},
+ {s:'sc',g:'scale',t:'גם אם הממוצע נמוך מאוד, הציון הנמוך ביותר הוא 5.',v:'גם אם הממוצע נמוך מאוד, הציון הנמוך ביותר הוא חמש.',r:[[1224,224,212,212]]},
+ {s:'sc',g:'avg',t:'ממוצע של 73 הופך ל-8, כי מעגלים כלפי מעלה.',v:'ממוצע של שבעים ושלוש הופך לשמונה, כי מעגלים כלפי מעלה.',r:[]}],
+ q:{t:'הממוצע של התלמיד הוא 73. מה כותבים בתעודה?',v:'הממוצע של התלמיד הוא שבעים ושלוש. מה כותבים בתעודה?',s:'sc',g:'gr',o:["73", "7", "8"],a:2,h:'הציונים הם עד 10, ומעגלים כלפי מעלה.'}},
+{id:'10',n:'המקצוע הבא',k:[
+ {s:'sc',g:'gr1',t:'לפני שעוברים מקצוע, לוחצים על שמירת שינויים.',r:[SV2],tap:1},
+ {s:'sc',g:'gr1',t:'לוחצים על הסמל שליד שם המקצוע.',r:[GI],tap:1},
+ {s:'sc',g:'sw',t:'בוחרים את המקצוע הבא, ולוחצים על אישור.',r:[[580,310,490,58],DG]},
+ {s:'sc',g:'card',t:'כשסיימתם את כל המקצועות, הצד הימני של התעודה מוכן.',r:[PV,PK]}],
+ q:{t:'סיימתם למלא ציונים בחומש. על מה לוחצים קודם?',s:'sc',g:'gr1',b:[['שמירת שינויים',SV2,1],['ביטול שינויים',[1310,860,250,60]],['החלפת מקצוע',GI],['יציאה ממסך מלא',FB]],h:'קודם כול שומרים.'}}
+];
+let i=0,k=0,run=0,playing=false,voice=null,vOn=true,mode='start',first=C.map(()=>null),max=0,cur=null;
+let who='',tid='';
+try{const d=JSON.parse(sessionStorage.rc1||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
+const save=()=>{try{sessionStorage.rc1=JSON.stringify({max,first,who,tid})}catch(e){}};
+const rc=r=>typeof r=='string'?R[r]:r;
+const cam=(b,z=1)=>{const w=$('st').clientWidth,q=w/1600;let x=0,y=0;if(b&&z>1){x=Math.min(Math.max(b[0]+b[2]/2-800/z,0),1600-1600/z);y=Math.min(Math.max(b[1]+b[3]/2-469/z,0),938-938/z)}$('wd').style.transform=`scale(${q*z}) translate(${-x}px,${-y}px)`};
+const show=o=>{cur=o;$('ms').classList.toggle('on',o.s=='ms');
+ $('ls').classList.toggle('on',!!o.l);$('dg').classList.toggle('on',!!o.d);$('sc').style.opacity=o.s=='sc'?1:0;if(o.s=='sc'&&$('sc').dataset.k!==o.g){$('sc').dataset.k=o.g;$('sc').innerHTML=SC[o.g]()}else if(o.s!='sc')$('sc').dataset.k='';
+ if($('pp').dataset.k!==(o.m||'')){$('pp').dataset.k=o.m||'';$('pp').innerHTML=o.m?PP[o.m]():''}$('cd').textContent=o.d==2?'●●●●':'';$('pn').textContent=LI[o.p||4][0];$('cn').textContent=o.c||1;
+ if($('ex').dataset.x!==(o.x||'')){$('ex').dataset.x=o.x||'';$('ex').innerHTML=o.x||''}
+ const r=(o.r||[]).map(rc);$('rg').className=o.m?'mn':'';$('rg').innerHTML=r.map(a=>`<i style="${px([a[0]-8,a[1]-8,a[2]+16,a[3]+16])}"></i>`).join('');
+ const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
+ if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
+ cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
+const DUR={};
+const REC=true; // true: מנגן את הקריינות מתיקיית voice
+const len=o=>REC&&vOn&&DUR[C[i].id+'-'+k]?Math.max(2900,DUR[C[i].id+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
+// קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
+const au=new Audio();au.preload='auto';
+const line=key=>{const [c,n]=key.split('-');const e=C.find(x=>x.id==c),o=n=='q'?e.q:e.k[n];return o.v||o.t};
+const speak=key=>new Promise(res=>{if(!vOn||(REC?!DUR[key]:!voice))return res();const fin=()=>{clearTimeout(t);res()};const t=setTimeout(fin,REC?DUR[key]*1000+6000:line(key).length*150+5000);
+ if(REC){au.onended=au.onerror=fin;au.src=(window.AUD&&AUD[key])||'voice/'+key+'.mp3';au.play().catch(fin);return}
+ const u=new SpeechSynthesisUtterance(line(key));u.voice=voice;u.lang=voice.lang;u.rate=.95;u.onend=u.onerror=fin;window._u=u;speechSynthesis.cancel();speechSynthesis.speak(u)});
+const quiet=()=>{au.pause();try{speechSynthesis.cancel()}catch(e){}};
+const hush=()=>{run++;au.onended=au.onerror=null;quiet()};
+const hue=j=>{const t=j/(C.length-1),[a,b,u]=t<.55?[[11,79,124],[242,182,61],t/.55]:[[242,182,61],[140,196,144],(t-.55)/.45];return`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*u))})`};
+const chaps=()=>{$('now').textContent=mode=='end'?'':`קטע ${i+1} מתוך ${C.length}: ${C[i].n}`;$('ch').innerHTML=C.map((c,j)=>`<li style="--c:${hue(j)}"><button data-j="${j}" aria-label="${c.n}" ${j>max?'disabled':''} ${j==i&&mode!='end'?'aria-current="step"':''}><i><b style="width:${j<max?100:j==i&&mode!='end'?(mode=='ask'?92:k/c.k.length*90):0}%"></b></i><span>${c.n}</span></button></li>`).join('')};
+const step=async()=>{const id=++run,o=C[i].k[k];mode='play';$('st').classList.remove('sm');$('nm').hidden=true;$('ch').hidden=$('now').hidden=false;$('st').hidden=$('lo').hidden=$('pl').hidden=false;$('qu').hidden=$('en').hidden=true;$('hs').innerHTML='';
+ $('cp').textContent=o.t;$('bp').textContent='השהיה';playing=true;show(o);chaps();
+ await Promise.all([new Promise(r=>setTimeout(r,len(o))),speak(C[i].id+'-'+k)]);
+ if(id!=run)return;k++;k<C[i].k.length?step():ask()};
+const ask=()=>{hush();mode='ask';playing=false;const q=C[i].q;$('pl').hidden=true;$('qu').hidden=false;$('nx').hidden=true;$('rw').hidden=false;
+ $('qt').textContent=q.t;$('fb').textContent='';$('qh').textContent=q.b?'לחצו על המקום הנכון במסך למעלה.':'';
+ $('st').classList.toggle('sm',!q.b);show(q.b?{...q,t:'',r:[]}:{...C[i].k[C[i].k.length-1],...(q.s?{s:q.s,x:q.x,g:q.g}:{}),r:[],tap:0,z:1});
+ $('op').innerHTML=(q.o||[]).map((t,j)=>`<button data-a="${j}">${t}</button>`).join('');
+ $('hs').innerHTML=(q.b||[]).map(([t,r],j)=>`<button data-a="${j}" aria-label="${t}" style="${px(r)}"></button>`).join('');
+ chaps();$('qt').focus({preventScroll:true});speak(C[i].id+'-q')};
+const answer=b=>{if(mode!='ask'||!b)return;quiet();const q=C[i].q,j=+b.dataset.a,good=q.b?!!q.b[j][2]:j==q.a,f=$('fb');
+ if(first[i]===null)first[i]=good;b.className=good?'ok':'no';
+ if(good){mode='done';f.className='ok';f.textContent='נכון!';document.querySelectorAll('#op button').forEach(x=>x.disabled=true);max=Math.max(max,i+1);save();chaps();$('nx').textContent=i==C.length-1?'לסיום':'לקטע הבא';$('nx').hidden=false;$('nx').focus({preventScroll:true});$('nx').scrollIntoView({block:'nearest'})}
+ else{f.className='no';f.textContent='לא מדויק. '+((q.w||{})[j]||q.h);if(q.o)b.disabled=true;else setTimeout(()=>b.className='',900);save()}};
+const end=()=>{hush();mode='end';$('now').hidden=$('st').hidden=$('lo').hidden=true;$('en').hidden=false;const n=first.filter(Boolean).length;
+ $('et').textContent='כל הכבוד, '+who+'!';$('es').textContent=`הציון: ${n} מתוך ${C.length} תשובות נכונות בניסיון הראשון.`;chaps();$('et').focus();send()};
+// שמירת התוצאה בגיליון של Google. בלי כתובת, הציון מוצג על המסך בלבד.
+let sent='';
+const send=async()=>{const v=$('sv');$('re').hidden=true;v.className='';if(!SAVE_URL){v.textContent='';return}if(sent==tid){v.className='ok';v.textContent='התוצאה נשמרה.';return}
+ v.textContent='שומרים את התוצאה...';const ab=new AbortController(),t=setTimeout(()=>ab.abort(),20000);
+ try{const q=await fetch(SAVE_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({course:'report-cards',id:tid,name:who,score:first.filter(Boolean).length,total:C.length,missed:C.filter((c,j)=>!first[j]).map(c=>c.n)}),signal:ab.signal});
+  const d=await q.json();if(!d.ok)throw 0;sent=tid;v.className='ok';v.textContent='התוצאה נשמרה.'}
+ catch(e){v.className='no';v.textContent='התוצאה לא נשמרה. בדקו את החיבור לאינטרנט ונסו שוב.';$('re').hidden=false}finally{clearTimeout(t)}};
+$('re').onclick=send;
+const play=j=>{hush();i=j;k=0;step()};
+const pause=()=>{if(mode!='play'||!playing)return;hush();playing=false;$('bp').textContent='המשך'};
+$('nm').onsubmit=e=>{e.preventDefault();const n=$('nf').value.trim().replace(/\s+/g,' ');if(n.replace(/[^\p{L}]/gu,'').length<2){$('ne').textContent='כתבו שם פרטי ושם משפחה.';$('nf').focus();return}
+ if(n!=who){who=n;tid=Date.now().toString(36)+Math.random().toString(36).slice(2,10);first=C.map(()=>null);max=0;i=0}save();play(i)};
+$('nf').value=who;$('nf').oninput=()=>$('ne').textContent='';$('ni').hidden=!SAVE_URL;
+$('bp').onclick=()=>playing?pause():step();
+$('br').onclick=$('rw').onclick=()=>play(i);
+$('nx').onclick=()=>i==C.length-1?end():play(i+1);
+$('ag').onclick=()=>{hush();first=C.map(()=>null);max=i=k=0;who=tid='';save();mode='start';$('en').hidden=$('ch').hidden=true;$('nm').hidden=false;$('gb').textContent='התחלה';$('nf').value='';$('nf').focus()};
+$('ch').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled&&+b.dataset.j<C.length)play(+b.dataset.j)};
+$('op').onclick=$('hs').onclick=e=>answer(e.target.closest('button'));
+$('bv').onclick=()=>{vOn=!vOn;$('bv').textContent='קול: '+(vOn?'פועל':'כבוי');if(playing){hush();step()}else if(!vOn)quiet()};
+const voices=()=>{try{const a=speechSynthesis.getVoices().filter(v=>/^(he|iw)/i.test(v.lang));voice=a.find(v=>/natural|online|google|enhanced|premium/i.test(v.name))||a[0]||null}catch(e){}$('bv').hidden=!REC&&!voice};
+voices();try{speechSynthesis.addEventListener('voiceschanged',voices)}catch(e){}
+document.addEventListener('visibilitychange',()=>document.hidden&&pause());
+addEventListener('keydown',e=>{if(e.key==' '&&mode=='play'&&!e.target.closest('button')){e.preventDefault();$('bp').click()}});
+if(max){$('gb').textContent='המשך מקטע '+(i+1)}
+const ro=new ResizeObserver(()=>{if(cur){if(cur.f)return cam(cur.f,cur.z);const r=(cur.r||[]).map(rc);const a=r[0];if(!a)cam();else{const x=Math.min(...r.map(a=>a[0])),y=Math.min(...r.map(a=>a[1]));cam([x,y,Math.max(...r.map(a=>a[0]+a[2]))-x,Math.max(...r.map(a=>a[1]+a[3]))-y],cur.z)}}});
+chaps();ro.observe($('st'));
+}
+</script>
+<script>
+// הדמות בעמוד הפתיחה. GD: אורך ההקלטה של כל משפט בשניות
+{const GD={},GL=["שלום! הגיע הזמן למלא תעודות, ואני כאן כדי לעזור.", "עושים את זה בשני שלבים: קודם ערכים והתנהגות, ואחר כך ציונים.", "והכי חשוב: לא לשכוח לשמור כל כמה דקות. בהצלחה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
+const voiced=()=>GL.every((_,j)=>GD['g-'+j]);
+const stop=()=>{clearTimeout(tm);au.pause();g.classList.remove('tk')};
+const say=()=>{clearTimeout(tm);if(n>=GL.length){g.classList.remove('tk');$('gr').textContent=voiced()?'להשמיע שוב':'עוד פעם';return}
+ $('gt').textContent=GL[n];g.classList.add('tk');const k='g-'+n,d=GD[k]?GD[k]*1000:1200+GL[n].length*62;
+ if(snd&&GD[k]){au.src=(window.AUD&&AUD[k])||'voice/'+k+'.mp3?v=2';au.play().catch(()=>{})}
+ tm=setTimeout(()=>{g.classList.remove('tk');n++;tm=setTimeout(say,450)},d)};
+const go=v=>{stop();n=0;snd=v;$('gr').textContent=v?'מההתחלה':voiced()?'להשמעה עם קול':'עוד פעם';say()};
+$('gr').onclick=()=>go(voiced());
+new MutationObserver(()=>{if($('nm').hidden)stop()}).observe($('nm'),{attributes:true,attributeFilter:['hidden']});
+if(!$('nm').hidden)go(false)}
+</script>
+</body></html>
